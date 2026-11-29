@@ -1,6 +1,6 @@
 ---
 docker_compose_persona: sys
-docker_compose_ver: 5.8.0
+docker_compose_ver: 5.8.1
 
 docker_compose_mirror: https://github.com/docker/compose/releases/download
 docker_compose_arch_map:
@@ -2754,3 +2754,26 @@ docker_compose_checksums:
     windows-aarch64: sha256:ec7a100a77d9aedbaa6e2b13a10140729860b58b8d2b6855d8191c52e7dd50fc
     # https://github.com/docker/compose/releases/download/v5.8.0/docker-compose-windows-x86_64.exe
     windows-x86_64: sha256:0c2d9245a5f61e8e3cc85009b8b4888fa82fded08239d28bd6da5ca818eda2b2
+  '5.8.1':
+    # https://github.com/docker/compose/releases/download/v5.8.1/docker-compose-darwin-aarch64
+    darwin-aarch64: sha256:775ddf9cfad37b21a29dd83707481d3806c2a83ed2139bc5f19543857d341d81
+    # https://github.com/docker/compose/releases/download/v5.8.1/docker-compose-darwin-x86_64
+    darwin-x86_64: sha256:59ddcb7f6a077b2b11b361fca4c62a1de20fd44054ec6c98188c9bb993db4fbb
+    # https://github.com/docker/compose/releases/download/v5.8.1/docker-compose-linux-aarch64
+    linux-aarch64: sha256:e169103deb35aa6633a78eca0a2a0658275d573dd689a33c839c71badfa00cce
+    # https://github.com/docker/compose/releases/download/v5.8.1/docker-compose-linux-armv6
+    linux-armv6: sha256:bcd23bb30aa1743fd88600b9536dd042395ec148aa19abb6752f91e93894a4a0
+    # https://github.com/docker/compose/releases/download/v5.8.1/docker-compose-linux-armv7
+    linux-armv7: sha256:33e4ffe998e3aee4bedeac7d1a4546c8937ecf9d87aa377860efd1591c19245f
+    # https://github.com/docker/compose/releases/download/v5.8.1/docker-compose-linux-ppc64le
+    linux-ppc64le: sha256:fc16a478948229883ef48c46347dd34ccf5d27475744c42d39f3e08182dece8c
+    # https://github.com/docker/compose/releases/download/v5.8.1/docker-compose-linux-riscv64
+    linux-riscv64: sha256:6b1021a5d4676ec4bc039926c1bfb4489fa986b74f385cf7d0baf76f71b5d2e2
+    # https://github.com/docker/compose/releases/download/v5.8.1/docker-compose-linux-s390x
+    linux-s390x: sha256:79ae688c1275925fa8931a58912b7bd7c25953c0b7d0b2382b219f8e40d7b62e
+    # https://github.com/docker/compose/releases/download/v5.8.1/docker-compose-linux-x86_64
+    linux-x86_64: sha256:cf2713394ca63900da5d00e0be12045634cea93a504e1ab2f2ae24eed7f2d359
+    # https://github.com/docker/compose/releases/download/v5.8.1/docker-compose-windows-aarch64.exe
+    windows-aarch64: sha256:b20430bda14878cee26410c1aadd6e0282a44c26f81bad540d7c8c101b4b9139
+    # https://github.com/docker/compose/releases/download/v5.8.1/docker-compose-windows-x86_64.exe
+    windows-x86_64: sha256:7a0e8c884521adfb5dbf7c6250f89172cd7f5cb68ce284c401cc3fe1a116f988
