@@ -1,2 +1,7 @@
 ---
+# Installed from git at fixed commits rather than through Ansible Galaxy.
+# v4.0.18
 - name: andrewrothstein.docker_binaries
+  src: https://github.com/andrewrothstein/ansible-docker_binaries.git
+  scm: git
+  version: 9976dcc3e206f05f7666c187ffb401477789b919
