@@ -1,3 +1,7 @@
 ---
+# Installed from git at fixed commits rather than through Ansible Galaxy.
+# 1.3.0
 - name: andrewrothstein.docker_cli_plugin
-  version: 1.3.0
+  src: https://github.com/andrewrothstein/ansible-docker_cli_plugin.git
+  scm: git
+  version: ae6ea5a234a12bd376f5110afab19a96bb538d9f
